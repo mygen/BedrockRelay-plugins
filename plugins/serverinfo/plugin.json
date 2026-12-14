@@ -1,0 +1,12 @@
+{
+  "id": "serverinfo",
+  "name": "Server info",
+  "version": "1.0.0",
+  "author": "BedrockRelay",
+  "description": "Your world at a glance, for everyone in the channel: its name, the address or invite link to join it, server speed (TPS), uptime, who is online and on what device, and the top ten players by playtime. Add live: True to /serverinfo to keep it in a channel, updated every minute. With Statistics installed, it shows Statistics' playtime.",
+  "homepage": "https://github.com/mygen/BedrockRelay-plugins/tree/main/plugins/serverinfo",
+  "minPackVersion": "0.4.0",
+  "platforms": ["server", "realm"],
+  "category": "world",
+  "commands": ["/serverinfo"]
+}
